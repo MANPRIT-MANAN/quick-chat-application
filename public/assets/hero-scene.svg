@@ -1,0 +1,37 @@
+<svg width="840" height="720" viewBox="0 0 840 720" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="840" height="720" rx="42" fill="url(#bg)"/>
+  <circle cx="129" cy="120" r="78" fill="#FFE0C6"/>
+  <circle cx="721" cy="138" r="64" fill="#CBE8FF"/>
+  <rect x="58" y="96" width="724" height="544" rx="34" fill="#FDFEFF"/>
+  <rect x="92" y="132" width="188" height="474" rx="28" fill="#EEF6FF"/>
+  <rect x="114" y="168" width="144" height="20" rx="10" fill="#B7D9FF"/>
+  <rect x="114" y="214" width="126" height="88" rx="24" fill="#DCEEFF"/>
+  <rect x="114" y="326" width="144" height="88" rx="24" fill="#FFD8E7"/>
+  <rect x="114" y="438" width="144" height="88" rx="24" fill="#FFF0BC"/>
+  <rect x="306" y="132" width="442" height="82" rx="28" fill="#F8FBFF"/>
+  <rect x="334" y="161" width="188" height="16" rx="8" fill="#1B3355"/>
+  <rect x="334" y="186" width="258" height="12" rx="6" fill="#8BA3C7"/>
+  <rect x="306" y="244" width="442" height="334" rx="30" fill="url(#panel)"/>
+  <rect x="334" y="276" width="228" height="72" rx="22" fill="#FFFFFF"/>
+  <rect x="364" y="299" width="126" height="12" rx="6" fill="#294161"/>
+  <rect x="364" y="320" width="152" height="10" rx="5" fill="#9CB0C8"/>
+  <rect x="506" y="388" width="210" height="72" rx="22" fill="#FEE2EC"/>
+  <rect x="534" y="411" width="108" height="12" rx="6" fill="#6B2A4E"/>
+  <rect x="534" y="432" width="144" height="10" rx="5" fill="#B17393"/>
+  <rect x="334" y="484" width="186" height="56" rx="20" fill="#E4F5EA"/>
+  <rect x="360" y="506" width="96" height="12" rx="6" fill="#225038"/>
+  <circle cx="346" cy="312" r="14" fill="#90CAF9"/>
+  <circle cx="518" cy="424" r="14" fill="#F8A9CC"/>
+  <circle cx="346" cy="512" r="14" fill="#86E7A8"/>
+  <defs>
+    <linearGradient id="bg" x1="40" y1="36" x2="760" y2="682" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFF9F1"/>
+      <stop offset="0.5" stop-color="#F4F7FF"/>
+      <stop offset="1" stop-color="#FFF4F8"/>
+    </linearGradient>
+    <linearGradient id="panel" x1="306" y1="244" x2="748" y2="578" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#EFF8FF"/>
+      <stop offset="1" stop-color="#FFF7FB"/>
+    </linearGradient>
+  </defs>
+</svg>

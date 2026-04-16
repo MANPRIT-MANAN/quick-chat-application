@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Quick Chat Auth</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body class="auth-page">
+    <header class="topbar site-topbar">
+      <a class="brand-mark" href="/">Quick Chat</a>
+      <nav class="topnav">
+        <a href="/">Home</a>
+        <a href="/explore.html">Explore</a>
+        <a class="nav-cta" href="/chat.html">Open App</a>
+      </nav>
+    </header>
+
+    <div class="auth-shell">
+      <section class="auth-promo glass-card">
+        <span class="eyebrow">Welcome back</span>
+        <h1>Welcome back to your live rooms.</h1>
+        <p>
+          Sign in to open direct messages, creator spaces, and team rooms with a more modern chat
+          experience.
+        </p>
+        <ul class="promo-list">
+          <li>Real-time replies and reactions</li>
+          <li>Group spaces and private threads</li>
+          <li>Presence and typing indicators</li>
+        </ul>
+        <div class="auth-visual-stack">
+          <img src="/assets/community-shot.svg" alt="Preview card showing a bright community dashboard" />
+          <img src="/assets/chat-moments.svg" alt="Preview card showing chat interaction scenes" />
+        </div>
+        <a class="ghost-link" href="/explore.html">Explore the product</a>
+      </section>
+
+      <section class="auth-card glass-card">
+        <div class="auth-tabs">
+          <button class="tab-btn active" data-mode="login">Login</button>
+          <button class="tab-btn" data-mode="register">Register</button>
+        </div>
+        <form id="auth-form" class="auth-form">
+          <label>
+            <span>Name</span>
+            <input id="name" placeholder="Your display name" />
+          </label>
+          <label>
+            <span>Email</span>
+            <input id="email" type="email" placeholder="you@example.com" required />
+          </label>
+          <label>
+            <span>Password</span>
+            <input id="password" type="password" placeholder="Minimum 4 characters" required />
+          </label>
+          <button id="submit-btn" type="submit">Login</button>
+        </form>
+        <p id="auth-status" class="status-line"></p>
+      </section>
+    </div>
+
+    <script src="/shared.js"></script>
+    <script src="/auth.js"></script>
+  </body>
+  </html>

@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Quick Chat App</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body class="chat-page">
+    <header class="topbar site-topbar chat-topbar">
+      <a class="brand-mark" href="/">Quick Chat</a>
+      <nav class="topnav">
+        <a href="/">Home</a>
+        <a href="/explore.html">Explore</a>
+        <a href="/auth.html">Account</a>
+      </nav>
+    </header>
+
+    <div class="chat-app-shell">
+      <aside class="rail-panel">
+        <a class="brand-mark" href="/">Quick Chat</a>
+        <a class="rail-link active" href="/chat.html">Inbox</a>
+        <a class="rail-link" href="/explore.html">Discover</a>
+        <a class="rail-link" href="/auth.html">Account</a>
+      </aside>
+
+      <section class="sidebar-panel glass-card">
+        <div class="sidebar-header">
+          <div>
+            <span class="eyebrow">Now chatting</span>
+            <h1>Inbox</h1>
+          </div>
+          <button id="logout-btn" class="small-button secondary">Logout</button>
+        </div>
+
+        <div class="current-user-card">
+          <div class="avatar-badge" id="profile-avatar">Q</div>
+          <div>
+            <strong id="current-user-name"></strong>
+            <p id="current-user-about"></p>
+          </div>
+        </div>
+
+        <div class="page-link-row">
+          <a class="mini-nav-link active" href="/chat.html">Inbox</a>
+          <a class="mini-nav-link" href="/explore.html">Explore</a>
+          <a class="mini-nav-link" href="/">Home</a>
+        </div>
+
+        <label class="search-field">
+          <span>Search chats</span>
+          <input id="search-input" placeholder="Search people or rooms" />
+        </label>
+
+        <div class="story-strip" id="story-strip"></div>
+
+        <div class="sidebar-section">
+          <div class="section-head">
+            <h2>Favorites</h2>
+          </div>
+          <div id="favorites-list" class="room-list"></div>
+        </div>
+
+        <div class="sidebar-section">
+          <div class="section-head">
+            <h2>Rooms</h2>
+          </div>
+          <div id="rooms-list" class="room-list"></div>
+        </div>
+
+        <div class="sidebar-section">
+          <div class="section-head">
+            <h2>Create Group</h2>
+          </div>
+          <form id="group-form" class="group-form">
+            <input id="group-name" placeholder="Campaign Squad" />
+            <div id="group-members" class="member-picks"></div>
+            <button type="submit" class="small-button">Create room</button>
+            <p id="group-status" class="status-inline"></p>
+          </form>
+        </div>
+      </section>
+
+      <main class="conversation-panel glass-card">
+        <div class="conversation-header">
+          <div>
+            <span class="eyebrow">Active room</span>
+            <h2 id="room-title">Choose a room</h2>
+            <p id="room-subtitle">Your messages will appear here in real time.</p>
+          </div>
+          <div class="header-chip-row">
+            <span class="status-chip">Live</span>
+            <span class="status-chip alt">Realtime</span>
+          </div>
+        </div>
+
+        <div id="messages" class="messages fancy-scroll"></div>
+        <div id="typing-indicator" class="typing-indicator"></div>
+
+        <form id="message-form" class="message-form hidden">
+          <input id="message-input" placeholder="Message the room..." maxlength="1000" />
+          <button type="submit">Send</button>
+        </form>
+      </main>
+
+      <aside class="details-panel glass-card">
+        <div class="sidebar-section">
+          <span class="eyebrow">Room Details</span>
+          <h2 id="details-room-name">No room selected</h2>
+          <p id="details-room-copy">
+            Pick a direct message or group room to see the latest activity and interact.
+          </p>
+        </div>
+
+        <div class="sidebar-section">
+          <span class="eyebrow">Discover</span>
+          <div id="discover-list" class="discover-list"></div>
+        </div>
+
+        <div class="sidebar-section">
+          <span class="eyebrow">Quick actions</span>
+          <div class="quick-action-grid">
+            <button id="favorite-room-btn" class="small-button secondary">Toggle favorite</button>
+            <a href="/explore.html" class="small-button linklike">See features</a>
+          </div>
+        </div>
+      </aside>
+    </div>
+
+    <script src="/socket.io/socket.io.js"></script>
+    <script src="/shared.js"></script>
+    <script src="/chat.js"></script>
+  </body>
+  </html>

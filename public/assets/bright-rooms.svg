@@ -1,0 +1,21 @@
+<svg width="520" height="420" viewBox="0 0 520 420" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="520" height="420" rx="36" fill="url(#paint0_linear_6_2)"/>
+  <rect x="34" y="42" width="452" height="336" rx="30" fill="#FFFFFF" fill-opacity="0.78"/>
+  <rect x="64" y="76" width="138" height="268" rx="22" fill="#EFF6FF"/>
+  <rect x="224" y="76" width="232" height="72" rx="24" fill="#FFF2F8"/>
+  <rect x="224" y="166" width="232" height="72" rx="24" fill="#F5FAFF"/>
+  <rect x="224" y="256" width="232" height="72" rx="24" fill="#FFF9E6"/>
+  <circle cx="110" cy="124" r="20" fill="#8FCBFF"/>
+  <circle cx="110" cy="184" r="20" fill="#F7B3D0"/>
+  <circle cx="110" cy="244" r="20" fill="#FFE08A"/>
+  <rect x="146" y="114" width="34" height="9" rx="4.5" fill="#58739A"/>
+  <rect x="146" y="174" width="26" height="9" rx="4.5" fill="#58739A"/>
+  <rect x="146" y="234" width="40" height="9" rx="4.5" fill="#58739A"/>
+  <defs>
+    <linearGradient id="paint0_linear_6_2" x1="20" y1="12" x2="494" y2="404" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFF8EF"/>
+      <stop offset="0.5" stop-color="#F1F8FF"/>
+      <stop offset="1" stop-color="#FFF1F7"/>
+    </linearGradient>
+  </defs>
+</svg>
