@@ -1,3 +1,5 @@
+Quick Chat Application - https://quick-chat-application.onrender.com
+
 # Quick Chat Application
 
 This is a minimal but polished real-time chat app built to stay simple.
